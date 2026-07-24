@@ -1,0 +1,10 @@
+# OS / editor / sync litter
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+*.tmp
+*.tmp.drivedownload
+.vscode/
+.idea/
